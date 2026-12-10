@@ -18,10 +18,10 @@ from mysql import connector
 # ------- DATABASE CONNECTION -------
 def get_connector():
     conn = connector.connect(
-        user = 'root',
-        password = 'root',
-        host = 'localhost',
-        port = '3306',
+        user = '****',
+        password = '****',
+        host = '*********',
+        port = '****',
         db = 'dn_student_db'
     )
     return conn
